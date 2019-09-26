@@ -3,3 +3,15 @@
 ## Applications
 
 [[Examples of MetaGraffiti in action|Applications]]
+
+## Framework
+
+[[Explanation of the framework architecture|Framework]]
+
+## Modules
+
+[[Technical details of each primary module|Modules]]
+
+## Inspiration
+
+[[Genesis of and motivation for development|Inspiration]]
