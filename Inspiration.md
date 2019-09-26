@@ -1,5 +1,7 @@
 The inspiration for MetaGraffiti originated from a travel blog I started when I set off on a trip to circumnavigate the planet in 2010.  I wanted to keep track of the places I visited, and more importantly, geotag my photos so they could be displayed on a map and show a progress of my adventures.
 
+[KevinAndEarth.com Circa 2010](https://raw.githubusercontent.com/DesignedSimplicity/MetaGraffiti/master/Documentation/KevinAndEarth-2010.png)
+
 I created a small utility called GeoGraffiti to help manage the geographic data streams.  This grew into a website to display the panoramic photography from my travels.
 
 After my trip, I decided to resettle in New Zealand, which offers so much beautiful scenery.  I started doing a lot of hiking (called tramping here) and decided to continue development to keep track of the hiking.
