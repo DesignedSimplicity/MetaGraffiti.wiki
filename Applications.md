@@ -1,4 +1,4 @@
-There are multiple implementations of various versions of this framework used both internally and externally.
+There are multiple implementations of this framework used currently both internally and externally.
 
 ## Administration Portal
 
