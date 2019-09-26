@@ -1,6 +1,8 @@
-There are multiple applications of the framework.
+There are multiple implementations of various versions of this framework used both internally and externally.
 
 ## Administration Portal
+
+The most recent and complete of these is the new Administration Portal which exposes all of the functionality of the current framework.  The features are documented with screenshots in a [separate readme file](https://github.com/DesignedSimplicity/MetaGraffiti/blob/master/Documentation/Admin/README.md).
 
 ## Panograffiti Website
 
