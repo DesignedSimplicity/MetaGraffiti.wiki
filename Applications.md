@@ -16,4 +16,4 @@ There are multiple applications of the framework.
 4. Save data into a single GPX file
 5. Convert to unified KML file
 
-![GpxGraffiti](https://raw.githubusercontent.com/DesignedSimplicity/MetaGraffiti/master/Documentation/GpxGraffiti/Main.png)
+![GpxGraffiti](https://raw.githubusercontent.com/DesignedSimplicity/MetaGraffiti/master/Documentation/GpxGraffiti.png)
