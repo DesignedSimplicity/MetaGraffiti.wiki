@@ -20,7 +20,7 @@ KevinAndEarth was originally a blog built using the very first version of GeoGra
 
 ## GpxGraffiti Application
 
-A small Windows application to batch process GPX files allows poor quality data points to be removed and multiple tracks to be merged into a single file streamlines the process of geotagging photos.
+This small Windows application is used to batch process GPX files, remove poor quality data points and merge multiple tracks into a single file to streamline the process of geotagging photos.
 
 1. Read and parse GPX file to perform distance calculations
 2. Remove points with low signial quality or errors
