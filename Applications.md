@@ -4,6 +4,8 @@ There are multiple implementations of various versions of this framework used bo
 
 The most recent and complete of these is the new Administration Portal which exposes all of the functionality of the current framework.  The features are documented with screenshots in a [separate readme file](https://github.com/DesignedSimplicity/MetaGraffiti/blob/master/Documentation/Admin/README.md).
 
+[![Administration Portal](https://raw.githubusercontent.com/DesignedSimplicity/MetaGraffiti/master/Documentation/Admin/Admin.png)](https://github.com/DesignedSimplicity/MetaGraffiti/blob/master/Documentation/Admin/README.md)
+
 ## Panograffiti Website
 
 ## KevinAndEarth Website
