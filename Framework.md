@@ -9,6 +9,6 @@ Additional projects and namespaces are a work-in-progress and follow an intrinsi
 ## MetaGraffiti.Base hosts three root namespaces
 
 * `Common` Type/string helpers, interfaces and extensions used across all projects
-* `Modules` Complex interdependent business logic classes further segmented into discrete functional groups
-* `Services` Aggregates and exposes internal Modules and external dependencies into discrete consumable functional components
+* `Modules` Complex interdependent business classes segmented into discrete functional groups
+* `Services` Aggregates internal and external functionality into discrete consumable components
 
