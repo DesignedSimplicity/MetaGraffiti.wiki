@@ -2,7 +2,7 @@
 
 ## Applications
 
-[[Examples of MetaGraffiti in action|Applications]]
+[[Examples implementations of MetaGraffiti in action|Applications]]
 
 ## Inspiration
 
