@@ -1,1 +1,0 @@
-The major release milestones are documented here
