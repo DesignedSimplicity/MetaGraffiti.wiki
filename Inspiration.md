@@ -33,4 +33,18 @@ I wanted to preserve the Graffiti concept but the software framework outgrew the
 ## OrthoGraffiti
 **Orthography** is a set of conventions for writing a language
 * Includes norms of spelling, hyphenation, capitalization, word breaks, emphasis, and punctuation.
+
 _This is a bit of a stretch, but represents the module responsible for loading and saving the core system data which can be considered the conventions of the MetaGraffiti language_
+
+### Future Development
+
+These are potential prefixes and namespaces for future planned development modules.
+
+* Chronography: an arrangement of past events
+* Chorography: The study of provinces, regions, cities, etc., as opposed to larger-scale geography.
+* Biography: An account of someone's life written by someone else.
+* Iconography: the visual images and symbols used in a work of art or the study or interpretation of these.
+* Lexicography: The art or craft of compiling, writing and editing dictionaries.
+* Glossography: The writing of glossaries or glosses; The study of ancient words or languages.
+* Diplography: double writing; the writing of something twice or in two forms.
+* Ideography: a branch of lexicography, specifically creating ideographic or conceptual dictionaries.
