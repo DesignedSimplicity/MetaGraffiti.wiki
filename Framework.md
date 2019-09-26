@@ -20,7 +20,7 @@ Additional projects and namespaces are a work-in-progress and follow an intrinsi
 * `Data` Simple classes which represent a set of attributes for an entity
 * `Info` Wraps one or more `Data` classes into a complex entity representation
 
-#### GeoGraffiti code examples
+#### Code Examples
 
 ##### Interfaces
 ``` csharp
