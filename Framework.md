@@ -1,0 +1,1 @@
+The MetaGraffiti Framework utilizes a consistent design across modules.
