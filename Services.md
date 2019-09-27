@@ -4,9 +4,9 @@ The [Administration Portal](https://github.com/DesignedSimplicity/MetaGraffiti/b
 
 The *Google Maps API* is leveraged to source much of the required geographical metadata. These are wrapped by a set of services and models so they conform to the naming conventions and patterns of the MetaGraffiti Framework. Other 3rd party dependencies can be added within [this service namespace](https://github.com/DesignedSimplicity/MetaGraffiti/tree/master/MetaGraffiti.Base/Services/External) as necessary.
 
-## TripSheetService
+## [TripSheetService.cs](https://github.com/DesignedSimplicity/MetaGraffiti/blob/master/MetaGraffiti.Base/Services/TripSheetService.cs)
 
-Provides the core functionality to load a list of places from a spreadsheet which is used to feed the Ortho, Carto and Topo services. [TripSheetService.cs](https://github.com/DesignedSimplicity/MetaGraffiti/blob/master/MetaGraffiti.Base/Services/TripSheetService.cs)
+Provides the core functionality to load a list of places from a spreadsheet which is used to feed the Ortho, Carto and Topo services. 
 
 ## CartoPlaceService
 
