@@ -11,8 +11,8 @@ At the very core of the system is the [Geo](https://github.com/DesignedSimplicit
 
 ### Geography
 * `GeoDistance` - Represents and calculates the distance between two or more geographic points
-* `GeoPosition` - Contains the data to describe and document a single point in space/time on earth
-* `GeoPolitical` - Consolidates common assignment of logical (non-physical) geographic attributes
+* `GeoPosition` - Contains the data to describe and document a single point in space/time
+* `GeoPolitical` - Consolidates assignment of logical (non-physical) geographic attributes
 
 
 ## Ortho
