@@ -6,8 +6,9 @@ At the very core of the system is the `Geo` module which contains numerous class
 
 ### Entities
 * `GeoTimezoneInfo` Olson or Windows set of time conversion rules (ex: Eastern Standard Time)
-* 'GeoCountryInfo` Immutable metadata about a world recognized country (ex: United States)
-* 'GeoRegionInfo` Details of first level political regions within a country (ex: Maryland)
+* `GeoCountryInfo` Immutable metadata about a world recognized country (ex: United States)
+* `GeoRegionInfo` Details of first level political regions within a country (ex: Maryland)
+[Browse Source](https://github.com/DesignedSimplicity/MetaGraffiti/tree/master/MetaGraffiti.Base/Modules/Geo/Info)
 
 ### Calculations
 
