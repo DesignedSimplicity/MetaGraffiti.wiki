@@ -2,7 +2,7 @@
 
 ## Applications
 
-[[Examples implementations of MetaGraffiti in action|Applications]]
+[[Examples implementation in action|Applications]]
 
 ## Framework
 
