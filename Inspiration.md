@@ -53,17 +53,18 @@ These are potential prefixes and namespaces for future planned development modul
 
 ### Entity Dictionary
 
-## Carto
+#### Carto
 
 * Place - A single point/radius/bounding box tied directly to an area (ex: Yosemite Valley Visitor Center)
 * Area - An area defined by a perimeter made of points (ex: Yosemite National Park)
 * Mark - A single point with additional metadata not bound to a particular area
 
-## Chrono
+#### Chrono
 
 * Tour - A consolidation of multiple trips (ex: South Island 2018)
 * Trip - A single component of a tour with multiple segments (ex: Gillespeie's Pass)
 * Path - A set of data describing the departure and arrival from an Area or Place (ex: Young Hut to Siberia Hut)
 * Stop - A set of data describing a visit to an Area or Place (ex: Gillespeie Peak)
 
-__Range, Space, District, Zone, Transit, Trek, Journey, Odyssey, Excursion, Expedition, Voyage, Passage, Travel__
+#### Other
+_Range, Space, District, Zone, Transit, Trek, Journey, Odyssey, Excursion, Expedition, Voyage, Passage, Travel_
