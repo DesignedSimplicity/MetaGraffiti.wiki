@@ -8,17 +8,17 @@
 
 Additional projects and namespaces are a work-in-progress and follow an intrinsic naming convention.
 
-### 2 MetaGraffiti.Base hosts three root namespaces
+### 2. MetaGraffiti.Base hosts three root namespaces
 
-1 `Common` Type/string helpers, interfaces and extensions used across all projects
-2 `Modules` Complex interdependent business classes segmented into discrete functional groups
-3 `Services` Aggregates internal and external functionality into discrete consumable components
+1. `Common` Type/string helpers, interfaces and extensions used across all projects
+2. `Modules` Complex interdependent business classes segmented into discrete functional groups
+3. `Services` Aggregates internal and external functionality into discrete consumable components
 
-### 3 Modules each contain three common components
+### 3. Modules each contain three common components
 
-1 `Base` Hosts module specific interfaces, enumerations and constants
-2 `Data` Simple classes which represent a set of attributes for an entity
-3 `Info` Wraps one or more `Data` classes into a complex entity representation
+1. `Base` Hosts module specific interfaces, enumerations and constants
+2. `Data` Simple classes which represent a set of attributes for an entity
+3. `Info` Wraps one or more `Data` classes into a complex entity representation
 
 #### Code Examples
 
