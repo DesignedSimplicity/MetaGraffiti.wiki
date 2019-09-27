@@ -6,8 +6,6 @@
 2. `MetaGraffiti.Base.Tests` Test coverage for the core framework
 3. `MetaGraffiti.Web.Admin` User interface for the management portal
 
-Additional projects and namespaces are a work-in-progress and follow an intrinsic naming convention.
-
 ### 2. MetaGraffiti.Base hosts three root namespaces
 
 1. `Common` Type/string helpers, interfaces and extensions used across all projects
