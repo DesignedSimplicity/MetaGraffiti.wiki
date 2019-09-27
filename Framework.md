@@ -1,24 +1,24 @@
 ## MetaGraffit is a trifecta of trifectas
 
-### MetaGraffiti is separated into three core projects
+### 1 MetaGraffiti is separated into three core projects
 
-* `MetaGraffiti.Base` Contains the core framework
-* `MetaGraffiti.Base.Tests` Test coverage for the core framework
-* `MetaGraffiti.Web.Admin` User interface for the management portal
+1 `MetaGraffiti.Base` Contains the core framework
+2 `MetaGraffiti.Base.Tests` Test coverage for the core framework
+3 `MetaGraffiti.Web.Admin` User interface for the management portal
 
 Additional projects and namespaces are a work-in-progress and follow an intrinsic naming convention.
 
-### MetaGraffiti.Base hosts three root namespaces
+### 2 MetaGraffiti.Base hosts three root namespaces
 
-* `Common` Type/string helpers, interfaces and extensions used across all projects
-* `Modules` Complex interdependent business classes segmented into discrete functional groups
-* `Services` Aggregates internal and external functionality into discrete consumable components
+1 `Common` Type/string helpers, interfaces and extensions used across all projects
+2 `Modules` Complex interdependent business classes segmented into discrete functional groups
+3 `Services` Aggregates internal and external functionality into discrete consumable components
 
-### Modules each contain three common components
+### 3 Modules each contain three common components
 
-* `Base` Hosts module specific interfaces, enumerations and constants
-* `Data` Simple classes which represent a set of attributes for an entity
-* `Info` Wraps one or more `Data` classes into a complex entity representation
+1 `Base` Hosts module specific interfaces, enumerations and constants
+2 `Data` Simple classes which represent a set of attributes for an entity
+3 `Info` Wraps one or more `Data` classes into a complex entity representation
 
 #### Code Examples
 
