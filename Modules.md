@@ -25,4 +25,18 @@ Getting data in and out of the system is handled by the [Ortho](https://github.c
 
 ## Carto
 
+The [Carto](https://github.com/DesignedSimplicity/MetaGraffiti/tree/master/MetaGraffiti.Base/Modules/Carto) module is utilized to generalize, encapsulate and consolidate geographic place data from multiple internal and external data sources.
+
+* `CartoPlaceInfo` - Aggregates all available data in a single common entity
+* `CartoPlaceData` - Represents data retrieved from Google Places API
+* `CartoPlaceSheetData` - Represents data loaded from the Excel repository
+
 ## Topo
+
+Data representing a set of geographic points is managed by the [Topo](https://github.com/DesignedSimplicity/MetaGraffiti/tree/master/MetaGraffiti.Base/Modules/Topo) module and is used primarily for manipulating GPX track file data.
+
+* `TopoStats` Process and holds the aggregated data about a GPX track
+* `TopoTrailInfo` The root entity for the data contained within a GPX file 
+* `TopoTrackInfo` GPX files contain one or more tracks
+* `TopoPointInfo` A single point contains within a track
+
