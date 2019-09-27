@@ -1,10 +1,10 @@
 ## MetaGraffit is a trifecta of trifectas
 
-### 1 MetaGraffiti is separated into three core projects
+### 1. MetaGraffiti is separated into three core projects
 
-1 `MetaGraffiti.Base` Contains the core framework
-2 `MetaGraffiti.Base.Tests` Test coverage for the core framework
-3 `MetaGraffiti.Web.Admin` User interface for the management portal
+1. `MetaGraffiti.Base` Contains the core framework
+2. `MetaGraffiti.Base.Tests` Test coverage for the core framework
+3. `MetaGraffiti.Web.Admin` User interface for the management portal
 
 Additional projects and namespaces are a work-in-progress and follow an intrinsic naming convention.
 
