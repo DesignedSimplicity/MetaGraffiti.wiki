@@ -2,7 +2,7 @@
 
 ## Applications
 
-[[Examples implementation in action|Applications]]
+[[Example implementations in action|Applications]]
 
 ## Framework
 
