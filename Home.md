@@ -4,10 +4,6 @@
 
 [[Examples implementations of MetaGraffiti in action|Applications]]
 
-## Inspiration
-
-[[Genesis of and motivation for development|Inspiration]]
-
 ## Framework
 
 [[Explanation of the software architecture|Framework]]
