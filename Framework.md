@@ -2,7 +2,7 @@
 
 ### 1. MetaGraffiti is separated into three core projects
 
-1. `MetaGraffiti.Base` Contains the core framework
+1. `[!MetaGraffiti.Base](https://github.com/DesignedSimplicity/MetaGraffiti/tree/master/MetaGraffiti.Base)` Contains the core framework
 2. `MetaGraffiti.Base.Tests` Test coverage for the core framework
 3. `MetaGraffiti.Web.Admin` User interface for the management portal
 
